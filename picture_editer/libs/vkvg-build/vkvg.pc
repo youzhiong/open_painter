@@ -1,0 +1,12 @@
+prefix=C:/Program Files (x86)/vkvg
+exec_prefix=C:/Program Files (x86)/vkvg
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: vkvg
+Description: Vulkan Vector Graphic
+Version: 0.3.0
+
+Requires:
+Libs: -L${libdir} -lvkvg
+Cflags: -I${includedir}
